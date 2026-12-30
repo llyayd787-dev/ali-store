@@ -1,12 +1,3 @@
 {
-  "items": [
-    {
-      "type": "app",
-      "name": "TikTok-TV-informal",
-      "cover": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1797339121238.jpg",
-      "file": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1797339119889.zip",
-      "fileId": 885113013,
-      "coverId": 885113082
-    }
-  ]
+  "items": []
 }
