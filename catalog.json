@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "video",
-      "name": "Black Ops-Theme",
-      "cover": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1797285442646.jpg",
-      "file": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1797284678192.mp4",
-      "fileId": 881898199,
-      "coverId": 881945463
-    },
-    {
-      "type": "video",
       "name": "The Knight",
       "cover": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1797287455014.jpg",
       "file": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1797286950677.mp4",
