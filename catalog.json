@@ -1,3 +1,15 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "973949606",
+      "type": "image",
+      "category": "static_wallpapers",
+      "name": "Night view",
+      "description": "In the nighttime atmosphere, amidst the rain clouds, a beautiful view",
+      "cover": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1798662956019.png",
+      "file": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1798662949080.png",
+      "fileId": 973949606,
+      "coverId": 973950095
+    }
+  ]
 }
