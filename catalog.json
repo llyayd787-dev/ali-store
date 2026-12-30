@@ -32,6 +32,17 @@
       "file": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1798663726257.png",
       "fileId": 974003586,
       "coverId": 974003781
+    },
+    {
+      "id": "974021163",
+      "type": "image",
+      "category": "static_wallpapers",
+      "name": "Tokyo After Dark",
+      "description": "breathtaking aerial view of Tokyo at night, revealing an endless sea of illuminated buildings, glowing highways, and bridges stretching across a peaceful river. The iconic Tokyo Skytree rises above the city, shining against the deep midnight-blue sky. A beautiful atmosphere of urban life, distant lights, and nighttime serenity.",
+      "cover": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/cover_1798663970168.jpg",
+      "file": "https:\/\/github.com\/llyayd787-dev\/ali-store\/releases\/download\/store\/1798663966756.png",
+      "fileId": 974021163,
+      "coverId": 974021309
     }
   ]
 }
